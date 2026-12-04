@@ -10,7 +10,7 @@
 
 OpenAerial 致力于降低空中智能系统从搭建、开发、训练到部署的整体门槛。我们以无人机参考平台为载体，逐步开放自研机械设计、系统集成方案、软件及仿真、数据、训练与部署流程，让全球开发者、科研团队和高校能够以可负担的成本开展自主飞行研究与应用开发，并共同积累可复用的成果。
 
-[平台总览](https://github.com/Accelerate11/OpenAerial) · [openaerial150 产品仓库](https://github.com/OpenAerial/openaerial150) · [参与贡献](https://github.com/OpenAerial/openaerial150/blob/main/CONTRIBUTING.md)
+[平台总览](https://github.com/Accelerate11/OpenAerial) · [openaerial150 产品仓库](https://github.com/OpenAerial/openaerial150) · [openaerial250 产品仓库](https://github.com/OpenAerial/openaerial250) · [参与贡献](https://github.com/OpenAerial/openaerial150/blob/main/CONTRIBUTING.md)
 
 ## 我们正在建设
 
@@ -21,11 +21,12 @@ OpenAerial 致力于降低空中智能系统从搭建、开发、训练到部署
 
 以上为逐步建设的方向，实际内容与验证范围以产品资料为准。
 
-## 首款产品：openaerial150
+## 产品目录
 
 | 产品 | 当前阶段 | 资料入口 |
 | --- | --- | --- |
 | openaerial150 | 设计与集成，已明确硬件选型和 PX4 + ROS 2 架构 | [独立产品仓库](https://github.com/OpenAerial/openaerial150) |
+| openaerial250 | 规划中，轴距 250 mm，其余硬件选型与设计资料待补充 | [独立产品仓库](https://github.com/OpenAerial/openaerial250) |
 
 目前尚未发布完整的产品设计与验证版本。产品资料将随研发进展更新，已验证能力会单独记录。
 
