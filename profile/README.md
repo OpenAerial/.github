@@ -8,7 +8,7 @@
 
 **可复现、可扩展的空中智能开放基础设施。**
 
-OpenAerial 致力于降低空中智能系统从搭建、开发、训练到部署的整体门槛。我们以智能无人机平台为载体，逐步开放自研机械设计、系统集成方案、软件及仿真、数据、训练与部署流程，让全球开发者、科研团队和高校能够以可负担的成本开展自主飞行研究与应用开发，并共同积累可复用的成果。
+OpenAerial 致力于降低空中智能系统从搭建、开发、训练到部署的整体门槛。我们以智能无人机平台为载体，逐步开放自研机械设计、硬件方案、系统集成方案、软件及仿真、数据、训练与部署流程，让全球开发者、科研团队和高校能够以可负担的成本开展自主飞行研究与应用开发，并共同积累可复用的成果。
 
 [平台总览](https://github.com/Accelerate11/OpenAerial) · [openaerial150 产品仓库](https://github.com/OpenAerial/openaerial150) · [openaerial250 产品仓库](https://github.com/OpenAerial/openaerial250) · [参与贡献](https://github.com/OpenAerial/openaerial150/blob/main/CONTRIBUTING.md)
 
