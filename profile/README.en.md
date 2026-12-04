@@ -10,7 +10,7 @@
 
 OpenAerial aims to lower the barriers to building, developing, training, and deploying aerial intelligence systems. Through reference UAV platforms, we progressively share our mechanical designs, system integration, software, and workflows for simulation, data, training, and deployment. Our goal is to help developers, researchers, and universities worldwide pursue autonomous flight research and applications at an affordable cost, while contributing reusable results.
 
-[Platform overview](https://github.com/Accelerate11/OpenAerial) · [openaerial150 product repository](https://github.com/OpenAerial/openaerial150) · [Contribute](https://github.com/OpenAerial/openaerial150/blob/main/CONTRIBUTING.en.md)
+[Platform overview](https://github.com/Accelerate11/OpenAerial) · [openaerial150 product repository](https://github.com/OpenAerial/openaerial150) · [openaerial250 product repository](https://github.com/OpenAerial/openaerial250) · [Contribute](https://github.com/OpenAerial/openaerial150/blob/main/CONTRIBUTING.en.md)
 
 ## What we are building
 
@@ -21,11 +21,12 @@ OpenAerial aims to lower the barriers to building, developing, training, and dep
 
 These are development goals. Product documentation defines what is available and what has been validated.
 
-## First product: openaerial150
+## Product directory
 
 | Product | Current stage | Materials |
 | --- | --- | --- |
 | openaerial150 | Design and integration; hardware selections and PX4 + ROS 2 architecture defined | [Dedicated product repository](https://github.com/OpenAerial/openaerial150) |
+| openaerial250 | Planning; 250 mm wheelbase confirmed, other hardware selections and design materials pending | [Dedicated product repository](https://github.com/OpenAerial/openaerial250) |
 
 A complete product design and validation release is not yet available. Materials will be updated as development progresses, with validated capabilities recorded explicitly.
 
