@@ -14,9 +14,11 @@ This repository maintains the public profile of [OpenAerial](https://github.com/
 
 Maintain Chinese `.md` and sibling English `.en.md` documentation together. Brand files reuse the existing first OpenAerial PNG design. See [project brand documentation](https://github.com/Accelerate11/OpenAerial/blob/main/assets/branding/README.en.md) for provenance and license status.
 
-## Current project
+## Projects
 
-The first product's designs, power board, BOMs, and deployment materials are maintained in the dedicated public repository [OpenAerial/openaerial150](https://github.com/OpenAerial/openaerial150). See [Accelerate11/OpenAerial](https://github.com/Accelerate11/OpenAerial) for the platform overview and existing research materials.
+- [OpenAerial 360](https://github.com/OpenAerial/openaerial360) provides assembly models, fabrication and printing files, a bill of materials, and electronics designs.
+- [OpenAerial 150](https://github.com/OpenAerial/openaerial150) documents a reference build and indoor simulation.
+- [OpenAerial 250](https://github.com/OpenAerial/openaerial250) tracks project plans and confirmed specifications.
 
 ## Maintenance
 

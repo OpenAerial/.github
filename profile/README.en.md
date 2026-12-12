@@ -1,41 +1,38 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/OpenAerial/.github/main/profile/assets/openaerial-logo.png" alt="OpenAerial" width="640">
+  <img src="https://raw.githubusercontent.com/OpenAerial/.github/main/profile/assets/openaerial-logo.png" alt="OpenAerial" width="300">
+</p>
+<p align="center">
+  <strong>Open UAV platforms for autonomous flight research</strong><br>
+  <a href="https://github.com/OpenAerial">中文</a> · English
 </p>
 
-# OpenAerial
+<p align="center">
+  <a href="https://github.com/OpenAerial/openaerial360"><img src="https://raw.githubusercontent.com/OpenAerial/openaerial360/main/media/hero.png" alt="OpenAerial 360 quadrotor, CAD rendering" width="720"></a>
+</p>
 
-[中文](https://github.com/OpenAerial/.github/blob/main/profile/README.md) | [English](https://github.com/OpenAerial/.github/blob/main/profile/README.en.md)
+<p align="center">
+  <a href="https://github.com/OpenAerial/openaerial360"><strong>OpenAerial 360</strong></a> ·
+  <a href="https://github.com/OpenAerial/openaerial360/releases/tag/hardware"><strong>Download hardware files</strong></a> ·
+  <a href="https://github.com/OpenAerial/openaerial360/blob/main/bom/OpenAerial360.csv">Bill of materials</a> ·
+  <a href="https://github.com/OpenAerial/openaerial360/tree/main/mechanical">Assembly</a> ·
+  <a href="https://github.com/OpenAerial/openaerial360/tree/main/electronics">Electronics and wiring</a>
+</p>
 
-**Open infrastructure for reproducible and extensible aerial intelligence.**
+**OpenAerial 360** is a quadrotor with a 360 mm wheelbase. Its MID-360 lidar captures 3D point clouds, a D435i camera measures depth ahead, and an Orin NX processes the sensor data onboard.
 
-OpenAerial aims to lower the barriers to building, developing, training, and deploying aerial intelligence systems. Through reference UAV platforms, we progressively share our mechanical designs, system integration, software, and workflows for simulation, data, training, and deployment. Our goal is to help developers, researchers, and universities worldwide pursue autonomous flight research and applications at an affordable cost, while contributing reusable results.
+The hardware downloads include the assembly STEP model, nested DXF files for the carbon plates, printable parts, and native designs and manufacturing files for both circuit boards. The files are available for evaluation and prototyping. Load and flight tests are pending.
 
-[Platform overview](https://github.com/Accelerate11/OpenAerial) · [openaerial150 product repository](https://github.com/OpenAerial/openaerial150) · [openaerial250 product repository](https://github.com/OpenAerial/openaerial250) · [Contribute](https://github.com/OpenAerial/openaerial150/blob/main/CONTRIBUTING.en.md)
+## More platforms
 
-## What we are building
-
-- **Reference platforms starting with mechanical design:** original structures, system BOMs, assembly guides, and commercial hardware integration.
-- **Workflows from development to deployment:** device interfaces, firmware configuration, onboard software, and autonomous flight capabilities.
-- **Research and experimentation infrastructure:** simulation, data, training, evaluation, and hardware validation.
-- **Materials maintained together:** clear version relationships, reproduction entry points, and Chinese and English documentation.
-
-These are development goals. Product documentation defines what is available and what has been validated.
-
-## Product directory
-
-| Product | Current stage | Materials |
+| Platform | Focus | Available resources |
 | --- | --- | --- |
-| openaerial150 | Design and integration; hardware selections and PX4 + ROS 2 architecture defined | [Dedicated product repository](https://github.com/OpenAerial/openaerial150) |
-| openaerial250 | Planning; 250 mm wheelbase confirmed, other hardware selections and design materials pending | [Dedicated product repository](https://github.com/OpenAerial/openaerial250) |
+| [OpenAerial 150](https://github.com/OpenAerial/openaerial150) | Autopilot integration and algorithm testing on an OddityRC XI35 airframe | [Reference build](https://github.com/OpenAerial/openaerial150/blob/main/README.en.md) · [Indoor simulation with PX4 and ROS 2](https://github.com/OpenAerial/openaerial150/blob/main/simulation/px4-lio-ego/README.en.md) |
+| [OpenAerial 250](https://github.com/OpenAerial/openaerial250) | UAV with a 250 mm wheelbase | [Project plans](https://github.com/OpenAerial/openaerial250#english). Component selection is pending. |
 
-A complete product design and validation release is not yet available. Materials will be updated as development progresses, with validated capabilities recorded explicitly.
+## Contribute
 
-## Build with us
+We share mechanical designs, electronics, and simulation examples so teams can reproduce an experiment and then try different sensors or algorithms.
 
-Contributions are welcome across mechanical design, hardware integration, software, simulation, data, validation, and documentation.
+Share build notes, simulation results, or improvements in the relevant project's Issues. Include your hardware configuration, the steps you followed, and what you observed so others can reproduce your results.
 
-- Understand the organization and contribution process: [Contributing](https://github.com/OpenAerial/openaerial150/blob/main/CONTRIBUTING.en.md).
-- Report issues or discuss improvements: [Product issues](https://github.com/OpenAerial/openaerial150/issues).
-- Review asset scope and origins: [Licensing and provenance](https://github.com/OpenAerial/openaerial150/blob/main/docs/licensing.en.md).
-
-Project-authored designs and integration materials will be shared progressively. Manufacturer materials for commercial modules are referenced within their actual published scope. Applicable licenses will be recorded with the respective assets.
+[360 hardware](https://github.com/OpenAerial/openaerial360/issues) · [150 integration and simulation](https://github.com/OpenAerial/openaerial150/issues) · [250 design](https://github.com/OpenAerial/openaerial250/issues)

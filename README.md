@@ -16,7 +16,9 @@
 
 ## 当前项目入口
 
-首款产品的设计、分电板、BOM 与部署资料在独立公开仓库 [OpenAerial/openaerial150](https://github.com/OpenAerial/openaerial150) 维护。平台总览与既有研究资料见 [Accelerate11/OpenAerial](https://github.com/Accelerate11/OpenAerial)。
+- [OpenAerial 360](https://github.com/OpenAerial/openaerial360) 提供整机设计、加工与打印文件、物料清单和电路资料。
+- [OpenAerial 150](https://github.com/OpenAerial/openaerial150) 提供硬件选型和室内仿真示例。
+- [OpenAerial 250](https://github.com/OpenAerial/openaerial250) 记录项目规划与已确定的规格。
 
 ## 维护
 
