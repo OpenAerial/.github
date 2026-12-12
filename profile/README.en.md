@@ -1,38 +1,23 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/OpenAerial/.github/main/profile/assets/openaerial-logo.png" alt="OpenAerial" width="300">
+  <img src="https://raw.githubusercontent.com/OpenAerial/.github/main/profile/assets/openaerial-logo.png" alt="OpenAerial" width="292">
 </p>
 <p align="center">
-  <strong>Open UAV platforms for autonomous flight research</strong><br>
+  <strong>Open hardware and simulation for autonomous flight</strong><br>
   <a href="https://github.com/OpenAerial">中文</a> · English
 </p>
 
-<p align="center">
-  <a href="https://github.com/OpenAerial/openaerial360"><img src="https://raw.githubusercontent.com/OpenAerial/openaerial360/main/media/hero.png" alt="OpenAerial 360 quadrotor, CAD rendering" width="720"></a>
-</p>
+OpenAerial develops reproducible experiments for drone developers and research teams. Each project brings its hardware choices, mechanical designs, electronics or simulation examples together so that teams can start with the same setup and compare results.
 
-<p align="center">
-  <a href="https://github.com/OpenAerial/openaerial360"><strong>OpenAerial 360</strong></a> ·
-  <a href="https://github.com/OpenAerial/openaerial360/releases/tag/hardware"><strong>Download hardware files</strong></a> ·
-  <a href="https://github.com/OpenAerial/openaerial360/blob/main/bom/OpenAerial360.csv">Bill of materials</a> ·
-  <a href="https://github.com/OpenAerial/openaerial360/tree/main/mechanical">Assembly</a> ·
-  <a href="https://github.com/OpenAerial/openaerial360/tree/main/electronics">Electronics and wiring</a>
-</p>
+## Platforms
 
-**OpenAerial 360** is a quadrotor with a 360 mm wheelbase. Its MID-360 lidar captures 3D point clouds, a D435i camera measures depth ahead, and an Orin NX processes the sensor data onboard.
-
-The hardware downloads include the assembly STEP model, nested DXF files for the carbon plates, printable parts, and native designs and manufacturing files for both circuit boards. The files are available for evaluation and prototyping. Load and flight tests are pending.
-
-## More platforms
-
-| Platform | Focus | Available resources |
+| Project | Focus | Get started |
 | --- | --- | --- |
-| [OpenAerial 150](https://github.com/OpenAerial/openaerial150) | Autopilot integration and algorithm testing on an OddityRC XI35 airframe | [Reference build](https://github.com/OpenAerial/openaerial150/blob/main/README.en.md) · [Indoor simulation with PX4 and ROS 2](https://github.com/OpenAerial/openaerial150/blob/main/simulation/px4-lio-ego/README.en.md) |
-| [OpenAerial 250](https://github.com/OpenAerial/openaerial250) | UAV with a 250 mm wheelbase | [Project plans](https://github.com/OpenAerial/openaerial250#english). Component selection is pending. |
+| [OpenAerial 150](https://github.com/OpenAerial/openaerial150) | Flight control and indoor navigation on a compact quadrotor | [Hardware](https://github.com/OpenAerial/openaerial150) · [PX4 and ROS 2 simulation](https://github.com/OpenAerial/openaerial150/tree/main/simulation/px4-lio-ego) |
+| [OpenAerial 250](https://github.com/OpenAerial/openaerial250) | Design and component selection for a 250 mm platform | [Project plan](https://github.com/OpenAerial/openaerial250) · [Design discussion](https://github.com/OpenAerial/openaerial250/issues) |
+| [OpenAerial 360](https://github.com/OpenAerial/openaerial360) | LiDAR, stereo depth and onboard computing | [Hardware design](https://github.com/OpenAerial/openaerial360) · [Downloads](https://github.com/OpenAerial/openaerial360/releases/latest) |
 
 ## Contribute
 
-We share mechanical designs, electronics, and simulation examples so teams can reproduce an experiment and then try different sensors or algorithms.
+Share a build, report an issue or propose a change in the relevant repository. For hardware questions, include photos and component part numbers. For simulation issues, include the environment, steps to reproduce and logs. Pull requests are welcome.
 
-Share build notes, simulation results, or improvements in the relevant project's Issues. Include your hardware configuration, the steps you followed, and what you observed so others can reproduce your results.
-
-[360 hardware](https://github.com/OpenAerial/openaerial360/issues) · [150 integration and simulation](https://github.com/OpenAerial/openaerial150/issues) · [250 design](https://github.com/OpenAerial/openaerial250/issues)
+[Browse all repositories](https://github.com/orgs/OpenAerial/repositories)
